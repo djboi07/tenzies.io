@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/tenzies.io/static/css/main.27735b64.css",
+    "main.js": "/tenzies.io/static/js/main.54678d37.js",
+    "static/js/453.ec0227c3.chunk.js": "/tenzies.io/static/js/453.ec0227c3.chunk.js",
+    "index.html": "/tenzies.io/index.html",
+    "main.27735b64.css.map": "/tenzies.io/static/css/main.27735b64.css.map",
+    "main.54678d37.js.map": "/tenzies.io/static/js/main.54678d37.js.map",
+    "453.ec0227c3.chunk.js.map": "/tenzies.io/static/js/453.ec0227c3.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.27735b64.css",
+    "static/js/main.54678d37.js"
+  ]
+}
